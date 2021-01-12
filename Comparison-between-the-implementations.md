@@ -1,4 +1,5 @@
-### We have compared our algorithms from this project and the previous project in javaHere are graphs with the results:
+### We have compared our algorithms from this project and the previous project in java. Here are graphs with the results:
+*We run the same testing algorithms over the same nodes, multiple times on each implementation on each function and take the average between them
 
 ![Shortest_path](https://user-images.githubusercontent.com/74137570/104340787-ba11f780-5501-11eb-8678-ca6c6f430896.png)
 

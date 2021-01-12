@@ -15,7 +15,7 @@
 
 ![Scc](https://user-images.githubusercontent.com/74137570/104340851-cb5b0400-5501-11eb-8aaa-9950bf0c8106.png)
 
-[More comparisons](https://github.com/miko-t/Ex3_OPP/wiki/More-comparison-tests)
+#### for more comparisons over big custom graph's [here](https://github.com/miko-t/Ex3_OPP/wiki/More-comparison-tests)
 
 ## Evaluation
 * We can clearly see that java is the fastest in all of our comparisons.

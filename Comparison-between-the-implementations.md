@@ -15,9 +15,22 @@
 
 ![Scc](https://user-images.githubusercontent.com/74137570/104340851-cb5b0400-5501-11eb-8aaa-9950bf0c8106.png)
 
+### Here are results on big random graphs we created
+
+![o_shortest_path](https://user-images.githubusercontent.com/74137570/104358241-d4a29b80-5516-11eb-88e4-ef2c5cce98b5.png)
+
+![o_sccs](https://user-images.githubusercontent.com/74137570/104358250-d704f580-5516-11eb-831f-728ce7af75f9.png)
+
+![o_Scc](https://user-images.githubusercontent.com/74137570/104358247-d5d3c880-5516-11eb-9e5e-d4b5de016e36.png)
+
 ## Evaluation
 * We can clearly see that java is the fastest with all of our comparisons.
 * NetworkX comes second.
 * At last come our project in python.
 
 #### it was expected that the python result would be the worst, as pure python isn't very efficient, especially on big calculations.
+
+#### Specs of the computer 
+* i-5 7400
+* 8gb ram
+* gtx 1060

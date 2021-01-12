@@ -24,9 +24,9 @@
 ![o_Scc](https://user-images.githubusercontent.com/74137570/104358247-d5d3c880-5516-11eb-9e5e-d4b5de016e36.png)
 
 ## Evaluation
-* We can clearly see that java is the fastest with all of our comparisons.
+* We can clearly see that java is the fastest in all of our comparisons.
 * NetworkX comes second.
-* At last come our project in python.
+* At last comes our project in python.
 
 #### it was expected that the python result would be the worst, as pure python isn't very efficient, especially on big calculations.
 

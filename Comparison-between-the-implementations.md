@@ -1,5 +1,3 @@
-# Comparison between the implementations
-
 ### We have compared our algorithms from this project and the previous project in javaHere are graphs with the results:
 
 ![Shortest_path](https://user-images.githubusercontent.com/74137570/104340787-ba11f780-5501-11eb-8678-ca6c6f430896.png)
@@ -11,4 +9,4 @@
 ## Evaluation
 * We can clearly see that java is the fastest with all of our comparisons.
 * NetworkX comes second.
-* At last come our project in python
+* At last come our project in python.

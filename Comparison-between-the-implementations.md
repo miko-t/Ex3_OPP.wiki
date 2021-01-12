@@ -15,13 +15,7 @@
 
 ![Scc](https://user-images.githubusercontent.com/74137570/104340851-cb5b0400-5501-11eb-8aaa-9950bf0c8106.png)
 
-### Here are more results on big random graphs we created
-
-![o_shortest_path](https://user-images.githubusercontent.com/74137570/104358241-d4a29b80-5516-11eb-88e4-ef2c5cce98b5.png)
-
-![o_sccs](https://user-images.githubusercontent.com/74137570/104358250-d704f580-5516-11eb-831f-728ce7af75f9.png)
-
-![o_Scc](https://user-images.githubusercontent.com/74137570/104358247-d5d3c880-5516-11eb-9e5e-d4b5de016e36.png)
+[More comparisons](https://github.com/miko-t/Ex3_OPP/wiki/More-comparison-tests)
 
 ## Evaluation
 * We can clearly see that java is the fastest in all of our comparisons.

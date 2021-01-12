@@ -20,6 +20,3 @@ the graph strong connected components
 
 #### some random graph
 ![p3](https://user-images.githubusercontent.com/48411662/104340557-7ae3a680-5501-11eb-82e4-ab4987211815.png)
-
-
-##### **Project contributors**: Michael trushkin, Andrey Bakhrakh

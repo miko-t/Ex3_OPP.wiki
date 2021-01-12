@@ -5,5 +5,4 @@
 
 > * [how to use](https://github.com/miko-t/Ex3_OPP/wiki/How-to-use)
 > * [run the test you'r self](https://github.com/miko-t/Ex3_OPP/wiki/run-it-your-self)
-
 ##### [go to readme](https://github.com/miko-t/Ex3_OPP/)

@@ -15,7 +15,7 @@
 
 ![Scc](https://user-images.githubusercontent.com/74137570/104340851-cb5b0400-5501-11eb-8aaa-9950bf0c8106.png)
 
-### Here are results on big random graphs we created
+### Here are more results on big random graphs we created
 
 ![o_shortest_path](https://user-images.githubusercontent.com/74137570/104358241-d4a29b80-5516-11eb-88e4-ef2c5cce98b5.png)
 

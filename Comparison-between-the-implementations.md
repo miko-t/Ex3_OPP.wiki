@@ -32,5 +32,5 @@
 
 #### Specs of the computer 
 * i-5 7400
-* 8gb ram
-* gtx 1060
+* 8-gb ram
+* GTX 1060

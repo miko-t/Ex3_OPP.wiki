@@ -7,6 +7,8 @@
 >  #####  each test between the implementations calculating on the same pair of nodes, for paths, and the same nodes for the SCC.
 ##### see the end result in the plots below
 
+##### NetworkX would return an object in 0 time for all scenarios, for SCC, we transform the object into list, as we want a list of all SCC's this transformation is what essentially what getting us runtime higher then 0.00sec.
+
 ![Shortest_path](https://user-images.githubusercontent.com/74137570/104340787-ba11f780-5501-11eb-8678-ca6c6f430896.png)
 
 ![Sccs](https://user-images.githubusercontent.com/74137570/104340831-c302c900-5501-11eb-97f4-a702f404a71c.png)

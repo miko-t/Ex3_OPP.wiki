@@ -1,5 +1,11 @@
 ### We have compared our algorithms from this project and the previous project in java. Here are graphs with the results:
-* We run the same testing algorithms over the same nodes, multiple times on each implementation on each function and take the average between them
+
+* we compare out python Code between Java from Ex2, and the networkX library. 
+* we run comparison test for each implementation and took the average time for each function
+
+##### note : we run each test multiple times and take the average time
+>  #####  each test between the implementations calculating on the same pair of nodes, for paths, and the same nodes for the SCC.
+##### see the end result in the plots below
 
 ![Shortest_path](https://user-images.githubusercontent.com/74137570/104340787-ba11f780-5501-11eb-8678-ca6c6f430896.png)
 
@@ -11,3 +17,5 @@
 * We can clearly see that java is the fastest with all of our comparisons.
 * NetworkX comes second.
 * At last come our project in python.
+
+#### it was expected that the python result would be the worst, as pure python isn't very efficient, especially on big calculations.
